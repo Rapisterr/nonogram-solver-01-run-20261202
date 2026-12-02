@@ -1,0 +1,1 @@
+Build the best nonogram solver: write one program that answers every instance of a drawn set. Each instance is one nonogram (a paint-by-numbers puzzle): puzzle.txt holds its width and height, then the block lengths of every row, top to bottom, and of every column, left to right. Your solver answers with a grid that satisfies every clue.
